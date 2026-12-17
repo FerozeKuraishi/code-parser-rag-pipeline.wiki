@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1276 282" role="img" aria-label="An indexing run reads one commit: git archive, secret scan, parse, embed only new content, then publish to Postgres in one transaction. Search, impact and the MCP server read from Postgres under row-level security." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#656d76"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="1275" height="281" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <g transform="translate(0,-20)">
+
+  <!-- pipeline row -->
+  <g font-size="14" font-weight="600" fill="#1f2328">
+    <rect x="30" y="56" width="176" height="64" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="46" y="83">Git repository</text>
+    <rect x="290" y="56" width="176" height="64" rx="6" fill="#fff4ec" stroke="#c4501a" stroke-width="1.5"/>
+    <text x="306" y="83">Snapshot + scan</text>
+    <rect x="550" y="56" width="176" height="64" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="566" y="83">Parse</text>
+    <rect x="810" y="56" width="176" height="64" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="826" y="83">Embed</text>
+    <rect x="1070" y="56" width="176" height="64" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="1086" y="83">Postgres</text>
+  </g>
+  <g font-size="12.5" fill="#656d76">
+    <text x="46" y="104">pinned or branch head</text>
+    <text x="306" y="104">gitleaks, exact redaction</text>
+    <text x="566" y="104">syntax units and links</text>
+    <text x="826" y="104">only new content</text>
+    <text x="1086" y="104">one transaction</text>
+  </g>
+
+  <g stroke="#656d76" stroke-width="1.25" marker-end="url(#arrow)">
+    <line x1="212" y1="88" x2="284" y2="88"/>
+    <line x1="472" y1="88" x2="544" y2="88"/>
+    <line x1="732" y1="88" x2="804" y2="88"/>
+    <line x1="992" y1="88" x2="1064" y2="88"/>
+  </g>
+  <g font-size="11.5" fill="#656d76" text-anchor="middle">
+    <text x="248" y="78">git archive</text>
+    <text x="508" y="78">clean files</text>
+    <text x="768" y="78">new text</text>
+    <text x="1028" y="78">vectors</text>
+  </g>
+
+  <g font-size="12" fill="#c4501a">
+    <text x="290" y="146">No parser or model sees</text>
+    <text x="290" y="162">unscanned source.</text>
+  </g>
+  <g font-size="12" fill="#656d76">
+    <text x="810" y="146">A one-method edit</text>
+    <text x="810" y="162">embeds one chunk.</text>
+  </g>
+
+  <!-- readers -->
+  <line x1="1158" y1="126" x2="1158" y2="204" stroke="#656d76" stroke-width="1.25" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="1146" y="170" font-size="11.5" fill="#656d76" text-anchor="end">reads as kb_reader, rows filtered by group</text>
+  <rect x="550" y="210" width="696" height="64" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <line x1="782" y1="222" x2="782" y2="262" stroke="#d0d7de"/>
+  <line x1="1014" y1="222" x2="1014" y2="262" stroke="#d0d7de"/>
+  <g font-size="14" font-weight="600" fill="#1f2328">
+    <text x="566" y="237">kb search</text>
+    <text x="798" y="237">kb impact</text>
+    <text x="1030" y="237">MCP server</text>
+  </g>
+  <g font-size="12.5" fill="#656d76">
+    <text x="566" y="258">vector and keyword, fused</text>
+    <text x="798" y="258">walk dependency links</text>
+    <text x="1030" y="258">six read-only tools</text>
+  </g>
+  </g>
+</svg>

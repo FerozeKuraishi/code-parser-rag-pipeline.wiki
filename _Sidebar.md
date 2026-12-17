@@ -1,21 +1,16 @@
-### Architecture Wiki
+**Architecture**
 
-**Part I — High-Level**
-* [1.1 System Context & Trust](#11-system-context--four-layer-trust-model)
-* [1.2 Local GPU vs. AWS Cloud](#12-dual-deployment-topology-local-gpu-workstation-vs-aws-cloud)
+- [From commit to index](Home#from-commit-to-index)
+- [What gets parsed](Home#what-gets-parsed)
+- [Following a dependency](Home#following-a-dependency)
+- [Storage and access](Home#storage-and-access)
+- [Search](Home#search)
+- [Business rules](Home#business-rules)
+- [Running it](Home#running-it)
+- [Not done yet](Home#not-done-yet)
 
-**Part II — Deep Dives**
-* [2.1 6-Stage Atomic Ingestion](#21-six-stage-atomic-ingestion-secret-gate--vector-cache)
-* [2.2 cAST & Cross-Repo Graph](#22-lossless-cast-structural-splitting--cross-language-dependency-graph)
-* [2.3 Schema, HNSW & RLS](#23-relational-data-model-partial-hnsw--row-level-security-enclave)
-* [2.4 Hybrid RRF & Context Pack](#24-single-statement-hybrid-rrf-sql--context-pack-review-lifecycle)
-* [2.5 Package & Module Matrix](#25-python-package--module-responsibility-matrix)
+**Repository**
 
----
-
-**Repository Links**
-* [Main Repository](https://github.com/FerozeKuraishi/code-parser-rag-pipeline)
-* [Visual Guide](https://github.com/FerozeKuraishi/code-parser-rag-pipeline/blob/main/docs/visual-guide.md)
-* [Usage & Operations](https://github.com/FerozeKuraishi/code-parser-rag-pipeline/blob/main/docs/usage.md)
-* [Measured Build Status](https://github.com/FerozeKuraishi/code-parser-rag-pipeline/blob/main/docs/build-status.md)
-* [Design Specification](https://github.com/FerozeKuraishi/code-parser-rag-pipeline/blob/main/spec/Local%20build%20spec%20code%20knowledge%20base%20for%20AI-DLC.md)
+- [README](https://github.com/FerozeKuraishi/code-parser-rag-pipeline#readme)
+- [Operations guide](https://github.com/FerozeKuraishi/code-parser-rag-pipeline/blob/main/docs/usage.md)
+- [Build status](https://github.com/FerozeKuraishi/code-parser-rag-pipeline/blob/main/docs/build-status.md)
